@@ -820,8 +820,8 @@ function renderLanding() {
       '</div>' +
       '<div class="landing">' +
         '<div class="tag">Análise de comunicação e presença digital</div>' +
-        '<h1 class="title">Vamos conhecer a&nbsp;sua&nbsp;marca<br><em>a fundo.</em></h1>' +
-        '<p class="subtitle">Este briefing substitui uma reunião. Quanto mais detalhes você trouxer, mais precisa fica a sua análise e mais certeiros ficam os seus 6 posts.</p>' +
+        '<h1 class="title" style="font-size:clamp(30px, 5.6vw, 43px);">Vamos conhecer a&nbsp;sua&nbsp;marca<br><em>com mais profundidade.</em></h1>' +
+        '<p class="subtitle">Este briefing é o ponto de partida da sua análise. É por meio dele que vamos entender o seu negócio, o seu público e o que torna a sua marca única. Quanto mais detalhadas forem as suas respostas, mais assertivo e profundo será o diagnóstico que vamos trazer para você.</p>' +
         (temProgresso
           ? '<div class="landing-actions"><button class="btn" id="btn-continue">Continuar de onde parei</button>' +
             '<button class="btn-link" id="btn-restart">Começar do zero</button></div>'
@@ -831,7 +831,7 @@ function renderLanding() {
             '<div class="landing-label">Como funciona</div>' +
             '<ul class="landing-list">' +
               '<li>Leva de 15 a 20 minutos.</li>' +
-              '<li>As respostas ficam salvas neste navegador: você pode parar e continuar depois.</li>' +
+              '<li>Responda com calma: exemplos, histórias e situações reais do seu dia a dia ajudam muito.</li>' +
               '<li>Os arquivos (métricas, logotipo, fotos) vão na pasta do Drive que enviamos pelo WhatsApp.</li>' +
             '</ul>' +
           '</div>' +
@@ -991,7 +991,6 @@ function renderQuestion() {
           '<button class="btn-back" id="btn-back">Anterior</button>' +
           (precisaBotao ? '<button class="btn" id="btn-next">' + (ultima ? 'Enviar briefing' : 'Continuar') + '</button>' : '') +
         '</div>' +
-        '<div class="save-note">Suas respostas ficam salvas neste navegador.</div>' +
       '</div>' +
     '</div>';
 
